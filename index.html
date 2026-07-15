@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lurpak × A4C Marketing – Proaktív ajánlat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', -apple-system, sans-serif; background: #faf8f5; color: #2c2c2c; line-height: 1.7; }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #1a5276 0%, #154360 50%, #0d3b5e 100%); padding: 80px 0 60px; text-align: center; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(ellipse at 30% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 60%); }
+    .hero-logo { display: flex; align-items: center; justify-content: center; gap: 24px; margin-bottom: 24px; flex-wrap: wrap; }
+    .hero-logo span { color: #d4af37; font-size: 28px; font-weight: 300; }
+    .hero-logo img { height: 48px; }
+    .hero h1 { color: #fff; font-size: 42px; font-weight: 800; margin-bottom: 12px; position: relative; }
+    .hero h1 span { color: #d4af37; }
+    .hero p { color: rgba(255,255,255,0.8); font-size: 18px; max-width: 600px; margin: 0 auto; position: relative; }
+
+    /* Sections */
+    section { padding: 60px 0; }
+    section:nth-child(even) { background: #fff; }
+    h2 { font-size: 32px; font-weight: 700; margin-bottom: 32px; color: #1a5276; text-align: center; }
+    h3 { font-size: 22px; font-weight: 600; margin: 28px 0 12px; color: #1a5276; }
+
+    /* Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 24px; }
+    .card { background: #fff; border-radius: 12px; padding: 32px 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; transition: transform 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+    .card .icon { font-size: 36px; margin-bottom: 16px; }
+    .card h3 { margin-top: 0; font-size: 20px; }
+    .card p { color: #555; font-size: 15px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-top: 24px; }
+
+    /* List */
+    ul { list-style: none; padding: 0; }
+    ul li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: flex-start; }
+    ul li:last-child { border: none; }
+    ul li::before { content: '✓'; color: #d4af37; font-weight: 700; font-size: 18px; }
+
+    /* CTA */
+    .cta { background: linear-gradient(135deg, #1a5276, #154360); color: #fff; text-align: center; padding: 60px 0; }
+    .cta h2 { color: #fff; }
+    .cta p { max-width: 600px; margin: 0 auto 24px; opacity: 0.85; }
+    .cta-btn { display: inline-block; background: #d4af37; color: #1a5276; padding: 16px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 18px; transition: background 0.2s; }
+    .cta-btn:hover { background: #e4c04a; }
+
+    /* Table */
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid #eee; }
+    th { background: #f0f5fa; font-weight: 600; color: #1a5276; }
+    tr:last-child td { border: none; }
+
+    /* Footer */
+    footer { background: #1a1a2e; color: rgba(255,255,255,0.6); padding: 40px 0; text-align: center; font-size: 14px; }
+    footer strong { color: #fff; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 28px; }
+      h2 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="container">
+    <div class="hero-logo">
+      <span style="font-size:40px;font-weight:800;color:#d4af37;">LURPAK</span>
+      <span>×</span>
+      <span style="font-size:32px;font-weight:700;color:#fff;">A4C</span>
+    </div>
+    <h1>A <span>Lurpak</span> sikere a konyhában kezdődik —<br>és a polcon folytatódik</h1>
+    <p>Proaktív marketing ajánlat az A4C Marketing Kft.-től</p>
+  </div>
+</div>
+
+<!-- BEVEZETŐ -->
+<section>
+  <div class="container">
+    <h2>Kedves Lurpak Magyarország!</h2>
+    <p style="font-size:18px;max-width:700px;margin:0 auto;text-align:center;">
+      Az <strong>A4C Marketing</strong> több mint <strong>25 éve</strong> segíti a nemzetközi és hazai márkákat az eladásösztönzés, 
+      promóció, direkt marketing és vásárlói kapcsolattartás területén. Büszkék vagyunk rá, hogy 
+      olyan partnerekkel dolgozhattunk együtt, mint az Auchan, a Coca-Cola, a Michelin, a Cinema City 
+      és számos más piacvezető brand.
+    </p>
+    <p style="font-size:18px;max-width:700px;margin:20px auto 0;text-align:center;">
+      Most szeretnénk bemutatni, hogyan segíthetnénk a <strong>Lurpak</strong> magyarországi jelenlétét 
+      és eladásait — a meglévő erősségeitekre építve, újszerű eszközökkel.
+    </p>
+  </div>
+</section>
+
+<!-- MIÉRT LURPAK + A4C -->
+<section>
+  <div class="container">
+    <h2>🧈 Miért pont most?</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="icon">🏆</div>
+        <h3>Lurpak: a legjobb vaj a világon</h3>
+        <p>A Lurpak nemrég elnyerte a <strong>legjobb vajmárka</strong> címet a Sajtvilágbajnokságon, több mint 30 piacvezető vaj előtt végezve. Ez a nemzetközi elismerés hatalmas hazai kommunikációs lehetőség.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>FMCG trendek újragondolva</h3>
+        <p>A vaj- és kenhető termékek piacán a prémium pozíció egyre fontosabb. A fogyasztók keresik a minőséget, a történetet és az élményt — nem csak terméket vásárolnak.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>25+ év FMCG tapasztalat</h3>
+        <p>Az A4C közel <strong>1500 sikeres promóciót</strong> bonyolított le, több százezer csomagot és nyereményt juttatva el fogyasztókhoz. A Lurpakhoz hasonló prémium élelmiszermárkákkal is dolgoztunk.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Vásárlói élmény, nem csak akció</h3>
+        <p>Hiszünk abban, hogy a leghatékonyabb promóció az, amelyik <strong>élményt ad</strong> — legyen szó főzőshow-ról, receptversenyről vagy okospolcos akcióról.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AJÁNLATI CSOMAGOK -->
+<section>
+  <div class="container">
+    <h2>📦 Javasolt megoldások</h2>
+    <p style="text-align:center;margin-bottom:20px;color:#666;">Több csomagban gondolkodunk — a mélység és az időtáv függvényében.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Megoldás</th>
+          <th>Leírás</th>
+          <th>Becsült időtáv</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Szezonális nyereményjátékok</strong></td>
+          <td>Karácsony, Húsvét, Grillszezon — Lurpak termékekhez kapcsolódó nyereményjátékok az Auchan, Tesco, Spar hálózatában (online + offline). Tervezés, jogi háttér, lebonyolítás, nyereménykiküldés.</td>
+          <td>Folyamatos, kampányonként 6-8 hét</td>
+        </tr>
+        <tr>
+          <td><strong>2. Receptalapú brand építés</strong></td>
+          <td>„Főzz a Lurpakkal!” — receptverseny / közösségi média kampány, ahol a fogyasztók saját receptjeikkel pályázhatnak. Szakács zsűri, havi nyertesek, receptgyűjtemény.</td>
+          <td>3-6 hónap</td>
+        </tr>
+        <tr>
+          <td><strong>3. Boltbeli promóciós aktivitások</strong></td>
+          <td>Kóstoltatások, okospolc kampányok, POP/POS anyagok kihelyezése. Közel 1000 boltot látogatunk országszerte — felmérjük a Lurpak láthatóságát és versenytársaihoz képesti pozícióját.</td>
+          <td>Folyamatos, havi ciklusok</td>
+        </tr>
+        <tr>
+          <td><strong>4. Vásárlói hűségprogram</strong></td>
+          <td>Lurpak vásárlói klub — receptek, exkluzív tartalmak, kedvezmények. Online regisztráció, adatbázis építés, rendszeres hírlevelek saját fejlesztésű rendszerünkkel (több mint 1M+ levél/küldés).</td>
+          <td>Indítás: 4-6 hét, utána folyamatos</td>
+        </tr>
+        <tr>
+          <td><strong>5. Influencer & média kapcsolatok</strong></td>
+          <td>Szakács influencerekkel, food bloggerekkel együttműködés. Receptvideók, főzős tartalmak, Lurpak "brand ambassador" program. Rádió/TV megjelenés (főzős műsorok).</td>
+          <td>2-3 hónap előkészítés + havi tartalom</td>
+        </tr>
+        <tr>
+          <td><strong>6. Lurpak × magyar gasztronómia</strong></td>
+          <td>Magyar séfekkel, éttermekkel közös promóció — „Lurpakkal készült” védjegy. Kóstoló estek, közös sajtómegjelenések. A prémium dán vaj és a magyar konyha találkozása.</td>
+          <td>3-6 hónap</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- MIÉRT A4C -->
+<section>
+  <div class="container">
+    <h2>💪 Miért az A4C?</h2>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon">📋</div>
+        <h3>Teljeskörű szolgáltatás</h3>
+        <p>Tervezéstől a lebonyolításig: kreatív, jogi, adózási, adatvédelmi, logisztikai háttér. Egy partner, minden megoldás.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏪</div>
+        <h3>Országos lefedettség</h3>
+        <p>Heti rendszerességgel több száz boltot látogatunk. Ismerjük a magyar kiskereskedelmet belülről.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Adatvezérelt döntések</h3>
+        <p>Saját fejlesztésű rendszereinkkel mérjük a promóciók hatékonyságát, a vásárlói viselkedést és az ROI-t.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚖️</div>
+        <h3>Jogi & adózási biztonság</h3>
+        <p>Saját adatvédelmi szakértőkkel és adótanácsadókkal minimalizáljuk a promóciók kockázatait.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>AI-eszközök a marketingben</h3>
+        <p>Modern AI megoldásokkal (tartalomgenerálás, elemzés, automatizáció) tesszük hatékonyabbá a kampányokat.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Fókuszban az eladásösztönzés</h3>
+        <p>Ez a fő profilunk. Nem szórjuk szét az energiánkat — abban vagyunk a legjobbak, amit csinálunk.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCIÁK -->
+<section>
+  <div class="container">
+    <h2>🏅 Partnereink közül</h2>
+    <div class="grid-3" style="text-align:center;">
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Auchan</div>
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Coca-Cola</div>
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Michelin</div>
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Cinema City</div>
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Ferencvárosi Vagyonkezelő</div>
+      <div style="padding:24px;font-weight:700;font-size:20px;color:#1a5276;">Koronás Cukor</div>
+    </div>
+    <p style="text-align:center;color:#666;margin-top:20px;">...és még számos FMCG, retail és szolgáltató brand</p>
+  </div>
+</section>
+
+<!-- KÖVETKEZŐ LÉPÉS -->
+<section class="cta">
+  <div class="container">
+    <h2>📞 Beszéljük meg!</h2>
+    <p>Szeretnénk személyesen bemutatni, hogyan tudnánk a Lurpak magyarországi marketingjét a következő szintre emelni. Egy félórás meeting keretében konkrét kampánytervekkel, előzetes költségbecsléssel és timeline-nal készülünk.</p>
+    <p style="font-size:20px;margin-bottom:24px;">
+      <strong>Vas Zoltán</strong> — ügyvezető
+    </p>
+    <a href="mailto:vas@a4c.hu" class="cta-btn">📧 vas@a4c.hu</a>
+  </div>
+</section>
+
+<!-- KAPCSOLAT -->
+<footer>
+  <div class="container">
+    <p style="margin-bottom:8px;"><strong>A4C Marketing Kft.</strong></p>
+    <p>1092 Budapest, Bakáts tér 2. fsz.</p>
+    <p>Web: <a href="https://www.a4c.hu" style="color:#d4af37;">www.a4c.hu</a></p>
+    <p style="margin-top:16px;opacity:0.5;">© 2026 A4C Marketing Kft. — All for clients!</p>
+  </div>
+</footer>
+
+</body>
+</html>
